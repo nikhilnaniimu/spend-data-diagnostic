@@ -1,10 +1,8 @@
 # StrateraQ Spend Data Diagnostic
 
-**Live tool:** https://YOURUSERNAME.github.io/spend-data-diagnostic/
-**California analysis (USD 151.2B, Grade A):** [PDF article](https://YOURUSERNAME.github.io/spend-data-diagnostic/StrateraQ-Field-Notes-01.pdf) &middot; [HTML report](https://YOURUSERNAME.github.io/spend-data-diagnostic/california-report.html) &middot; [raw results JSON](california-results.json)
+**Live tool:** https://nikhilnaniimu.github.io/spend-data-diagnostic/
+**California analysis (USD 151.2B, Grade A):** [PDF article](https://nikhilnaniimu.github.io/spend-data-diagnostic/StrateraQ-Field-Notes-01.pdf) &middot; [HTML report](https://nikhilnaniimu.github.io/spend-data-diagnostic/california-report.html) &middot; [raw results JSON](california-results.json)
 **Reproduce it:** download the official dataset from [data.ca.gov](https://data.ca.gov/dataset/purchase-order-data) and drop it into the tool.
-
-> After enabling GitHub Pages, edit this file and replace YOURUSERNAME with your GitHub username (2 minutes, instructions in the repo).
 
 ---
 

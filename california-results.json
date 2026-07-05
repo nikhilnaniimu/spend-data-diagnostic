@@ -1,0 +1,349 @@
+{
+ "elapsed": "4.4",
+ "rows": 345672,
+ "cols": 33,
+ "spend": 151203510995.85333,
+ "uniqueRaw": 24427,
+ "canonical": 23554,
+ "score": 93,
+ "grade": "A",
+ "dims": [
+  {
+   "name": "Supplier master integrity",
+   "pct": 94,
+   "w": 25
+  },
+  {
+   "name": "Classification coverage",
+   "pct": 100,
+   "w": 20
+  },
+  {
+   "name": "Critical field completeness",
+   "pct": 100,
+   "w": 20
+  },
+  {
+   "name": "Duplicate exposure",
+   "pct": 94,
+   "w": 15
+  },
+  {
+   "name": "Amount integrity",
+   "pct": 83,
+   "w": 10
+  },
+  {
+   "name": "Date integrity",
+   "pct": 70,
+   "w": 10
+  }
+ ],
+ "catCoveragePct": "99.9",
+ "uncatSpend": 189415255.0300001,
+ "junkCatRows": 0,
+ "dupeRows": 14631,
+ "dupeSpend": 369087539.52000034,
+ "amtInvalid": 30,
+ "amtZero": 7494,
+ "amtNeg": 1437,
+ "negAbs": 171694412.12000015,
+ "dateInvalid": 17462,
+ "dateMin": "2003-01-03",
+ "dateMax": "2015-12-29",
+ "lpaSpendPct": "2.6",
+ "lpaRows": 92259,
+ "missingSupRows": 57,
+ "missingSupSpend": 4261224.649999999,
+ "fragClusters": 785,
+ "fragSpend": 12216918646.830013,
+ "top": [
+  {
+   "name": "County of Los Angeles",
+   "v": 2,
+   "rows": 62,
+   "spend": 5014989132,
+   "vars": [
+    "County of Los Angeles",
+    "County of Los Angeles DPR"
+   ]
+  },
+  {
+   "name": "Amerisource Bergen Drug Corporation",
+   "v": 2,
+   "rows": 1479,
+   "spend": 723892294,
+   "vars": [
+    "Amerisource Bergen",
+    "Amerisource Bergen Drug Corporation"
+   ]
+  },
+  {
+   "name": "HP Enterprise Services",
+   "v": 2,
+   "rows": 19,
+   "spend": 522374052,
+   "vars": [
+    "HP Enterprise Services",
+    "HP Enterprise Services LLC"
+   ]
+  },
+  {
+   "name": "Riverside County",
+   "v": 2,
+   "rows": 16,
+   "spend": 455347639,
+   "vars": [
+    "Riverside County EDA",
+    "Riverside County"
+   ]
+  },
+  {
+   "name": "Maxim Healthcare Services",
+   "v": 3,
+   "rows": 32,
+   "spend": 374711330,
+   "vars": [
+    "MAXIMUS HEALTH SERVICES INC",
+    "Maxim Healthcare Services",
+    "Maxim Healthcare Services, Inc."
+   ]
+  },
+  {
+   "name": "Maximus, Inc.",
+   "v": 2,
+   "rows": 13,
+   "spend": 363639422,
+   "vars": [
+    "MAXIMUS, Inc",
+    "Maximus, Inc."
+   ]
+  },
+  {
+   "name": "The GEO Group Inc",
+   "v": 2,
+   "rows": 8,
+   "spend": 295507156,
+   "vars": [
+    "The GEO Group Inc",
+    "The GEO Group, Inc."
+   ]
+  },
+  {
+   "name": "Regents of the University of California, Davis",
+   "v": 2,
+   "rows": 471,
+   "spend": 287945705,
+   "vars": [
+    "Regents of the University of California",
+    "Regents of the University of California, Davis"
+   ]
+  },
+  {
+   "name": "ACS State & Local Solutions Inc.",
+   "v": 2,
+   "rows": 5,
+   "spend": 264974443,
+   "vars": [
+    "ACS State & Local Solutions Inc.",
+    "ACS State & Local Solutions, Inc."
+   ]
+  },
+  {
+   "name": "Intuitive Health Services",
+   "v": 2,
+   "rows": 55,
+   "spend": 240575538,
+   "vars": [
+    "INTUITIVE HEALTH SERVICES, INC",
+    "Intuitive Health Services"
+   ]
+  },
+  {
+   "name": "University of California San Francisco",
+   "v": 2,
+   "rows": 132,
+   "spend": 228825484,
+   "vars": [
+    "University of California San Francisco",
+    "University of California, San Francisco"
+   ]
+  },
+  {
+   "name": "Department of General Services",
+   "v": 2,
+   "rows": 999,
+   "spend": 212061778,
+   "vars": [
+    "Department of General Services",
+    "Department of Gneral Services"
+   ]
+  },
+  {
+   "name": "WestCare California, Inc",
+   "v": 2,
+   "rows": 17,
+   "spend": 172100517,
+   "vars": [
+    "WestCare California, Inc",
+    "WestCare California"
+   ]
+  },
+  {
+   "name": "IBM",
+   "v": 2,
+   "rows": 158,
+   "spend": 95259331,
+   "vars": [
+    "IBM",
+    "IBM CORPORATION"
+   ]
+  },
+  {
+   "name": "The Regents of the University of California, Irvine",
+   "v": 4,
+   "rows": 133,
+   "spend": 89274653,
+   "vars": [
+    "The Regents of the University of California",
+    "The Regents of the University of California, Merced",
+    "The Regents of the University of California, Irvine",
+    "The Regents of the University of California, Davis"
+   ]
+  }
+ ],
+ "fill": [
+  {
+   "col": "creation_date",
+   "pct": 100
+  },
+  {
+   "col": "purchase_date",
+   "pct": 94.9
+  },
+  {
+   "col": "fiscal_year",
+   "pct": 100
+  },
+  {
+   "col": "lpa_number",
+   "pct": 26.7
+  },
+  {
+   "col": "purchase_order_number",
+   "pct": 100
+  },
+  {
+   "col": "requisition_number",
+   "pct": 4.2
+  },
+  {
+   "col": "acquisition_type",
+   "pct": 100
+  },
+  {
+   "col": "sub_acquisition_type",
+   "pct": 19.7
+  },
+  {
+   "col": "acquisition_method",
+   "pct": 100
+  },
+  {
+   "col": "sub_acquisition_method",
+   "pct": 8.9
+  },
+  {
+   "col": "department_name",
+   "pct": 100
+  },
+  {
+   "col": "supplier_code",
+   "pct": 100
+  },
+  {
+   "col": "supplier_name",
+   "pct": 100
+  },
+  {
+   "col": "supplier_qualifications",
+   "pct": 100
+  },
+  {
+   "col": "supplier_zip_code",
+   "pct": 79.7
+  },
+  {
+   "col": "cal_card",
+   "pct": 100
+  },
+  {
+   "col": "item_name",
+   "pct": 100
+  },
+  {
+   "col": "item_description",
+   "pct": 99.9
+  },
+  {
+   "col": "quantity",
+   "pct": 100
+  },
+  {
+   "col": "unit_price",
+   "pct": 100
+  },
+  {
+   "col": "total_price",
+   "pct": 100
+  },
+  {
+   "col": "classification_codes",
+   "pct": 100
+  },
+  {
+   "col": "normalized_UNSPSC",
+   "pct": 99.7
+  },
+  {
+   "col": "commodity_title",
+   "pct": 99
+  },
+  {
+   "col": "class",
+   "pct": 99
+  },
+  {
+   "col": "class_title",
+   "pct": 99
+  },
+  {
+   "col": "family",
+   "pct": 99
+  },
+  {
+   "col": "family_title",
+   "pct": 99
+  },
+  {
+   "col": "segment",
+   "pct": 99
+  },
+  {
+   "col": "segment_title",
+   "pct": 99
+  },
+  {
+   "col": "location_zip",
+   "pct": 79.7
+  },
+  {
+   "col": "location_lat",
+   "pct": 78.8
+  },
+  {
+   "col": "location_long",
+   "pct": 78.8
+  }
+ ]
+}
